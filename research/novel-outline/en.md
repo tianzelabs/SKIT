@@ -4,7 +4,7 @@
 
 ## Volume 0 — In the Beginning, There Was Data.
 
-**Two chapters out. Volume 0 is ongoing.** Does getting better at guessing the same bell count as learning? Chapter 1 checks a single attention head in SQLite, swaps a future bell, then gives the output screws one turn. Chapter 2 shows the same visitors in the same order to the tin bear and its frozen twin, then tests them on positions withheld from training. Next comes a residual connection and LayerNorm at the same toy scale, checked against an independent numerical implementation.
+**Learn.** The story will restart with Chapter 1. Can SKIT use experience to make a better choice when it meets something unfamiliar?
 
 ## Volume 1 · New Sign, Same Hat
 

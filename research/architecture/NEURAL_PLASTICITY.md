@@ -1,5 +1,5 @@
 # Neural plasticity
 
-**Existing mechanism:** A fixed-topology perceptron updates its weights and bias from labeled examples. [EXP001](../experiments/EXP001-perceptron/README.md) proposes testing the behavioral effect of such updates.
+Fixed-topology learning adjusts parameters within an existing computation. Structural plasticity would also change which elements participate or how they connect.
 
-**Candidate for later study:** Add or remove connections and compare with fixed topology under a stated resource budget. The project has no evidence yet for any benefit from structural change.
+An open question is whether adding or removing connections improves measured performance at matched cost. Compare structural growth with fixed topology under a stated resource budget.

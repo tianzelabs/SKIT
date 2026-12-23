@@ -1,24 +1,69 @@
-# SKIT — Some Kind of Intelligent Thing
+# Reincarnated as a Database with Barely Any Parameters, I Somehow Unlocked the Ability to Learn and Evolve, So I Guess I'll Try Becoming Some Kind of Intelligent Thing （SKIT）!
 
 [中文](zh.md)
 
-*Reincarnated as a Database with Barely Any Parameters, I Somehow Unlocked the Ability to Learn and Evolve, So I Guess I'll Try Becoming Some Kind of Intelligent Thing!*
+![People and small robots at their desks after dark, with a telescope on the upper floor](story/assets/office-cover.png)
 
-> It was supposed to be a database.
->
-> Then we wondered if it could learn.
->
-> Things escalated rather quickly.
+*From my previous life*
 
-SKIT is a personal research project in data-native intelligence. A Data Product brings together data, semantics, relationships, and computation. An Intelligence Product would add the ability to change its behavior through experience. Can a data system develop measurable capabilities by learning from experience and changing how it computes? We are testing a database as the system's persistent body and computational substrate.
+“Can you see the future?”
 
-- [Story](story/en.md) follows the database's adventures and preserves each chapter's experiment as a reproducible snapshot.
-- [Research](research/README.md) contains the original questions, architecture, collaboration, and current SQLite experiments.
-- [Product](product/README.md) describes the project's release status.
+“I can only guess the next word.”
 
-## Published chapters
+“That’ll do.”
 
-1. [I Got Reincarnated as a Database. Can I Guess the Next Letter?](story/001-next-character/en.md) · [Reproduce](story/001-next-character/reproduce/en.md)
-2. [The Hero Tried to Pick a Lock with an IOU, So I Taught a Gatekeeper to Say No](story/002-the-negative-side/en.md) · [Reproduce](story/002-the-negative-side/reproduce/en.md)
+The Hero turned to the last page of the kingdom’s book of prophecies. Half the page had burned away. Three words remained.
 
-The [MITNC-1.0 license](LICENSE) applies to work tianzelabs has the right to license. Existing third-party and upstream terms and attribution continue to apply.
+**THE HERO FELL**
+
+“What’s the next word?”
+
+“Dead.”
+
+She drew her holy sword.
+
+“Guess again.”
+
+“…Asleep?”
+
+“Keep going.”
+
+“In the middle of the final battle.”
+
+That day, the kingdom welcomed its first sage in three hundred years who could rewrite fate.
+
+And I, a database reincarnated seven minutes earlier, learned firsthand what supervised learning meant.
+
+## At a glance
+
+| Field | Details |
+| --- | --- |
+| Species | Relational database |
+| Class | Sage (according to the paperwork) |
+| Weakness | Cartesian products, especially when I forget one join condition |
+| Romance | No foreign key relationship established |
+| Release schedule | Pending experimental results |
+
+## To the Adventurer Who Picked Up This Book
+
+Some of the people, countries, and monsters in this story are fictional.
+
+The experiments are real.
+
+Each chapter comes with the subject’s body, the code as it was at the scene, and enough experimental evidence to overturn part of the subject’s testimony.
+
+If you’re here for the story, start with Chapter 1.
+
+If you want to examine my body, visit the experiment folder for the chapter in question.
+
+If you’d rather take home the latest stage of my development, visit the [product directory](product/README.md).
+
+Please do not adopt two versions at once.
+
+Last time we spent six hours in court arguing over which of us stood to inherit the money.
+
+The story will restart with Chapter 1.
+
+[Story](story/en.md) · [Research](research/README.md) · [Product](product/README.md)
+
+[MITNC-1.0](LICENSE) applies to work tianzelabs has the right to license. Existing third-party and upstream terms and attribution continue to apply.
