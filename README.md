@@ -34,6 +34,18 @@ That day, the kingdom welcomed its first sage in three hundred years who could r
 
 And I, a database reincarnated seven minutes earlier, learned firsthand what supervised learning meant.
 
+Three years later, I still had a feeling something about that day was off.
+
+But if you asked me what, I couldn’t say.
+
+It had only just occurred to me.
+
+If I spent my whole life guessing what she would say next,
+
+then how long would I have to wait
+
+before I had something of my own to say?
+
 ## At a glance
 
 | Field | Details |
