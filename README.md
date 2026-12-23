@@ -94,6 +94,8 @@ Please do not adopt two versions at once.
 
 Last time we spent six hours in court arguing over which of us stood to inherit the money.
 
+[研究笔记与原稿档案 / Research notes and original archive](research/README.md)
+
 ## 许可 / License
 
 本仓库中 tianzelabs 有权许可的作品采用 [MITNC-1.0](LICENSE)。现有第三方与上游作品沿用各自的许可和署名。

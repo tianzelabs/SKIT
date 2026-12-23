@@ -1,0 +1,15 @@
+# Current focus
+
+**Chapter:** Volume 0 — In the Beginning, There Was Data.
+
+**Question:** Can the scoring, updates, and lineage of a single-neuron learning loop be expressed as relational data and SQL?
+
+**Learning objective:** Trace feature and weight rows through the SQL prediction, then follow an error into a recorded state change.
+
+**Active task:** Inspect and reproduce the [SQLite prototype](../experiments/sql-perceptron/README.md).
+
+**Read first:** [Research questions](../research/QUESTIONS.md), [learning roadmap](../research/LEARNING_ROADMAP.md), [H001](../research/HYPOTHESES.md), and [EXP001](../experiments/EXP001-perceptron/README.md).
+
+**Direction:** The project owner prioritized the database prototype to study ML with data engineering methods. EXP001 remains the fixture and protocol reference.
+
+**Next step:** Compare one update-enabled trace event with the frozen control and follow both through to their held-out predictions.

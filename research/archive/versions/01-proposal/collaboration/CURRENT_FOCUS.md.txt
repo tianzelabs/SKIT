@@ -1,0 +1,15 @@
+# Current focus
+
+**Chapter:** Volume 0 — In the Beginning, There Was Data.
+
+**Question:** Can experience change a single neuron's behavior in a way that improves accuracy on unseen inputs?
+
+**Learning objective:** Derive an error-driven weight update by hand and connect it to the neuron's predictions.
+
+**Active task:** 阿研 owns the first proposal. 阿惑 owns its independent scientific review.
+
+**Read first:** [Research questions](../research/QUESTIONS.md), [learning roadmap](../research/LEARNING_ROADMAP.md), [H001](../research/HYPOTHESES.md), and [EXP001](../experiments/EXP001-perceptron/README.md).
+
+**Open decision:** The human investigator will decide whether this small task and its success criterion are the right starting point.
+
+**Next step:** Complete the independent review and bring any material findings to the human. After approval, the human hand-calculates and implements the update.
