@@ -12,8 +12,6 @@
 
 **“How else am I supposed to activate you?”**
 
-*From my previous life*
-
 “Can you see the future?”
 
 “I can only guess the next word.”
