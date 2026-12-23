@@ -58,6 +58,14 @@ The royal capital sent the Hero a sage in the mail. Inside the box were me, a `.
 
 **002** · [勇者拿欠条撬门，我只好教门卫学会说不](002-the-negative-side/zh.md)<br>[The Hero Tried to Pick a Lock with an IOU, So I Taught a Gatekeeper to Say No](002-the-negative-side/en.md)<br>[中文复现](002-the-negative-side/REPRODUCE.zh.md) · [English reproduction](002-the-negative-side/README.md)
 
+## 研究大纲 / Research outline
+
+我们正在研究如何从头设计面向机器学习的数据库引擎，使学习状态的变化能够由数据库原生表示、执行、持久化并回放。已刊实验在 SQLite 上运行，为后续工作提供可复现的对照。
+
+We are researching how to design a database engine for machine learning that can represent, execute, persist, and replay changes to learning state. The published SQLite experiments provide a reproducible baseline.
+
+[六项研究原理与对照 / Six research principles and their controls](research/OUTLINE.md)
+
 ## 致捡到本书的冒险者
 
 本作品涉及的部分人物、国家及魔物纯属虚构。
