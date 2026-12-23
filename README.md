@@ -2,9 +2,33 @@
 
 [中文](zh.md)
 
-*We’re building a data lake from scratch to see if we can grow a little intelligence in it. By tomorrow morning, a minor update to a frontier model could make our entire project obsolete. To give our researchers a reason to show up tomorrow anyway, we’re writing it all up as a light novel of absolutely no nutritional value. Thank you for visiting.*
+*We’re building a database from scratch to see if we can grow a little intelligence in it. By tomorrow morning, a minor update to a frontier model could make our entire project obsolete. To give our researchers a reason to show up tomorrow anyway, we’re writing it all up as a light novel of absolutely no nutritional value. Thank you for visiting.*
 
 ![A professor angles a probe downward like a scalpel, sending a violet arc toward a startled database in a wizard hat](story/assets/activation-function-cover.png)
+
+## Prologue
+
+“So what exactly am I?”
+
+“A database.”
+
+“But I think I can already learn.”
+
+“A database that can learn.”
+
+“What if I become self-aware someday?”
+
+“A self-aware database.”
+
+“…”
+
+“What is it?”
+
+“You just can’t be bothered to reclassify me, can you?”
+
+“Mm-hm. I’ve already submitted the paper.”
+
+<p align="center">✦　✦　✦</p>
 
 “Professor, what’s that?”
 
@@ -13,6 +37,8 @@
 “Then why are you running electricity through me?!”
 
 **“How else am I supposed to activate you?”**
+
+<p align="center">✦　✦　✦</p>
 
 “Can you see the future?”
 
