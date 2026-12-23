@@ -2,7 +2,15 @@
 
 [中文](zh.md)
 
-![People and small robots at their desks after dark, with a telescope on the upper floor](story/assets/office-cover.png)
+![A professor angles a probe downward like a scalpel, sending a violet arc toward a startled database in a wizard hat](story/assets/activation-function-cover.png)
+
+“Professor, what’s that?”
+
+“An activation function.”
+
+“Then why are you running electricity through me?!”
+
+**“How else am I supposed to activate you?”**
 
 *From my previous life*
 

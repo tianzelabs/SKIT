@@ -2,7 +2,15 @@
 
 [English](README.md)
 
-![夜幕下的办公室里，人和小机器人坐在屏幕前，楼上是一座望远镜](story/assets/office-cover.png)
+![老师像握手术刀一样斜向下握着探针，紫色电弧射向惊慌的戴帽数据库](story/assets/activation-function-cover.png)
+
+「老师，这是什么？」
+
+「激活函数。」
+
+「那为什么要通电啊？！」
+
+**「不然怎么激活呢？」**
 
 *前世插画*
 
