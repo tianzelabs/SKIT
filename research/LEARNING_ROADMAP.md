@@ -1,7 +1,9 @@
 # Learning roadmap
 
-1. Work through the smallest mechanism by hand. For a threshold neuron, draw the decision boundary from its dot product and bias, then predict how a weight change moves it.
+1. Start with the Transformer. Trace how token embeddings and position information enter the model, then work through one self-attention head by hand to see how it combines information across positions. Read [Vaswani et al., *Attention Is All You Need* (2017)](https://arxiv.org/abs/1706.03762).
 2. After human approval, implement the mechanism and compare a trace with the hand calculation.
 3. Compare behavior on held-out inputs against a matched control. Consider whether storage or retrieval could account for the difference before attributing the result to learning.
+
+Keep architecture and training objective distinct. The architecture specifies how the model computes representations, and the objective specifies what training optimizes. Next-token prediction serves as a reference task for studying those mechanisms. SKIT's research goal is to test whether a data system can develop measurable capabilities through experience.
 
 Questions about retention and persistent representations remain open. See the [method](method/en.md) for how to choose and record a chapter experiment.

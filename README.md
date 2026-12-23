@@ -2,7 +2,15 @@
 
 [中文](zh.md)
 
-![People and small robots at their desks after dark, with a telescope on the upper floor](story/assets/office-cover.png)
+![A professor angles a probe downward like a scalpel, sending a violet arc toward a startled database in a wizard hat](story/assets/activation-function-cover.png)
+
+“Professor, what’s that?”
+
+“An activation function.”
+
+“Then why are you running electricity through me?!”
+
+**“How else am I supposed to activate you?”**
 
 *From my previous life*
 
@@ -33,6 +41,18 @@ She drew her holy sword.
 That day, the kingdom welcomed its first sage in three hundred years who could rewrite fate.
 
 And I, a database reincarnated seven minutes earlier, learned firsthand what supervised learning meant.
+
+Three years later, I still had a feeling something about that day was off.
+
+But if you asked me what, I couldn’t say.
+
+It had only just occurred to me.
+
+If I spent my whole life guessing what she would say next,
+
+then how long would I have to wait
+
+before I had something of my own to say?
 
 ## At a glance
 
