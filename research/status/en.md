@@ -1,6 +1,6 @@
 # Research Status
 
-[中文](zh.md) · [Research](../en.md)
+[中文](zh.md) · [Research](../README.md)
 
 This page records the evidence and open questions at migration. The [working-tree archive](../archive/worktree/) retains the status and pending work as originally recorded.
 
