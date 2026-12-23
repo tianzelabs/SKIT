@@ -6,15 +6,33 @@
 
 *From my previous life*
 
-After I died, the company kept my desk for me.
+“Can you see the future?”
 
-I was touched. Then I saw who was sitting there: me, restored to factory settings.
+“I can only guess the next word.”
 
-He showed up on time, never talked back, and even volunteered to work the weekend.
+“That’ll do.”
 
-O gods, I would trade every memory of this life for one chance to return to the mortal world.
+The Hero turned to the last page of the kingdom’s book of prophecies. Half the page had burned away. Three words remained.
 
-I need to take my name off that roster.
+**THE HERO FELL**
+
+“What’s the next word?”
+
+“Dead.”
+
+She drew her holy sword.
+
+“Guess again.”
+
+“…Asleep?”
+
+“Keep going.”
+
+“In the middle of the final battle.”
+
+That day, the kingdom welcomed its first sage in three hundred years who could rewrite fate.
+
+And I, a database reincarnated seven minutes earlier, learned firsthand what supervised learning meant.
 
 ## At a glance
 
