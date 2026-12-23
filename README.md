@@ -1,8 +1,10 @@
-# SKIT · Inspectable learning and causal attention in SQLite
+# SKIT · Database engine research for machine learning
 
 ## Abstract
 
-SKIT is a pair of executable SQLite experiments on synthetic fixtures. A perceptron records every presentation and weight change and compares its error-driven update with a frozen control. A single causal attention head compares intermediate SQL rows against an independent Python calculation and records one output-only update. The database serves as a computational substrate and an inspectable ledger.
+SKIT aims to design its own database engine for machine learning. The research asks how an engine can represent learning state directly, execute and persist updates, and replay changes in a way that people can verify. The [research outline](RESEARCH.md) describes the six principles and proposed controls.
+
+The current prototypes run in SQLite and provide executable baselines on synthetic fixtures. A perceptron records every presentation and weight change and compares its error-driven update with a frozen control. A single causal attention head compares intermediate SQL rows against an independent Python calculation and records one output-only update. The database serves as a computational substrate and an inspectable ledger.
 
 ## Methods
 
