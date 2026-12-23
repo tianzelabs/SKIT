@@ -1,6 +1,6 @@
 # SQLite 单头注意力实验
 
-[中文正文](zh.md) · [English story](en.md) · [English reproduction](README.md)
+[中文正文](../zh.md) · [English](en.md)
 
 小说中用黑板让 SKIT 选去处是虚构情节。实验测量的是固定样本内的输出层更新。
 
@@ -18,7 +18,7 @@
 
 ```sh
 db_dir=$(mktemp -d)
-python3 001-next-character/code/reproduce.py "$db_dir/attention"
+python3 story/001-next-character/code/reproduce.py "$db_dir/attention"
 sqlite3 -header -column "$db_dir/attention/attention.sqlite" 'SELECT * FROM training_step; SELECT * FROM output_update ORDER BY dim, symbol;'
 ```
 
@@ -26,6 +26,6 @@ sqlite3 -header -column "$db_dir/attention/attention.sqlite" 'SELECT * FROM trai
 
 SQLite 3.50.4 上两条序列各有六条可见边，前向最大绝对误差为 0。修改位置 2 的输入，前缀最大变化为 0，位置 2 的最大 logit 变化为 0.535910196696。输出层 SGD 将样本损失从 0.689529264341 降至 0.658303696267。梯度、权重、损失的最大误差为 0，重开后仍为 0，保留一条训练步和四条逐权重审计记录。
 
-[归档摘要](artifacts/run.txt)来自一次完整复现。[有序 SQL 行](artifacts/rows.json)包括原始输入、权重、可见注意力边、上下文、读出及损失，以及更新后重开数据库读取的审计行。更新前部分由同一固定 schema 重建。
+[归档摘要](../artifacts/run.txt)来自一次完整复现。[有序 SQL 行](../artifacts/rows.json)包括原始输入、权重、可见注意力边、上下文、读出及损失，以及更新后重开数据库读取的审计行。更新前部分由同一固定 schema 重建。
 
-两个新库的运行摘要一致。重复提交同一步触发主键约束，回滚后库内容一致。另在测试库中注入权重写入错误，回滚后训练步、审计记录和权重均恢复到执行前的状态。[product 分支](https://github.com/tianzelabs/SKIT/tree/product)保留相关回归测试。
+两个新库的运行摘要一致。重复提交同一步触发主键约束，回滚后库内容一致。另在测试库中注入权重写入错误，回滚后训练步、审计记录和权重均恢复到执行前的状态。[product 目录](../../../product/README.md)保留相关回归测试。

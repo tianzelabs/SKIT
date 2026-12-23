@@ -66,4 +66,4 @@
 
 但我也开始有点怕知道了。
 
-[下一话](../002-the-negative-side/zh.md) · [English](en.md) · [目录](../README.md)
+[下一话](../002-the-negative-side/zh.md) · [English](en.md) · [目录](../zh.md) · [实验复现](reproduce/zh.md)

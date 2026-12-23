@@ -58,4 +58,4 @@ We took the tin bear and his twin upstairs. The top step bumped against the unde
 
 Somebody knocked from inside the refrigerator. Three knocks. On the third, a voice exactly like mine asked whether they did a monthly rate.
 
-[Previous chapter](../001-next-character/en.md) · [中文](zh.md) · [Contents](../README.md)
+[Previous chapter](../001-next-character/en.md) · [中文](zh.md) · [Contents](../en.md) · [Reproduce the experiment](reproduce/en.md)

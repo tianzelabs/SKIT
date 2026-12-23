@@ -68,4 +68,4 @@ She put down the straw and settled my paper hat on me. We were at the well by th
 
 I was beginning to be a little afraid to know.
 
-[Next chapter](../002-the-negative-side/en.md) · [中文](zh.md) · [Contents](../README.md)
+[Next chapter](../002-the-negative-side/en.md) · [中文](zh.md) · [Contents](../en.md) · [Reproduce the experiment](reproduce/en.md)

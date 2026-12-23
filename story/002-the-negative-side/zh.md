@@ -58,4 +58,4 @@
 
 冰箱里有人敲门。敲了三下。第三下，一个和我一样的声音从里面问，有没有长住折扣。
 
-[上一话](../001-next-character/zh.md) · [English](en.md) · [目录](../README.md)
+[上一话](../001-next-character/zh.md) · [English](en.md) · [目录](../zh.md) · [实验复现](reproduce/zh.md)
