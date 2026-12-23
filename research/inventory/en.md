@@ -1,6 +1,8 @@
 # Migration Provenance and Integrity
 
-[中文](zh.md) · [Research](../en.md)
+[中文](zh.md) · [Research](../README.md)
+
+The working tree now maps the local research documents directly to [research/](../README.md) and its sibling work directories into that directory. The inventory below documents the earlier archival import. For the evidence recorded at that migration, see the [historical status](../status/en.md).
 
 The local working tree covers **43 paths**. Of these, 25 match the local HEAD, 6 are tracked edits and 12 are untracked. The archive also carries **14 earlier versions** and **one pre-migration review**. The last column gives the SHA-256 of the original source bytes. The exact original README is preserved separately. The rendered copy points to the renamed historical agent guidelines. All 43 working-tree paths and contents match the last local checkpoint tree.
 
@@ -58,7 +60,7 @@ Run `shasum -a 256 -c research/archive/SHA256SUMS` from the repository root to v
 
 Nine experiment files match the pinned main snapshot byte for byte. Published rows, run logs and replay are available in [001](https://github.com/tianzelabs/SKIT/tree/745d2645ab2c7e72dbadc54efc3bd3a758e45c2d/001-next-character/artifacts) and [002](https://github.com/tianzelabs/SKIT/tree/745d2645ab2c7e72dbadc54efc3bd3a758e45c2d/002-the-negative-side/artifacts). The chapter packages move to [Story](../../story/en.md) with their code and artifacts intact.
 
-The table compares the pinned product release. Its exporter loads the diagnostic on an in-memory copy, while the archived version expects the diagnostic to have been loaded. The HTML templates also differ. The maintained English version is in [Product](../../product/README.md).
+The table compares the pinned product release. Its exporter loads the diagnostic on an in-memory copy, while the archived version expects the diagnostic to have been loaded. The HTML templates also differ. The maintained English exporter now lives with the [research experiments](../experiments/sql-perceptron/README.md).
 
 | Path | Product byte comparison | Product SHA-256 |
 | --- | --- | --- |
@@ -106,7 +108,7 @@ Local refs cover 12 reachable commits and seven distinct trees. Two commits shar
 
 ## Integration sources
 
-The six principles, custom engine direction, experiment scope, citations and controls in [#1](https://github.com/tianzelabs/SKIT/pull/1) and [#2](https://github.com/tianzelabs/SKIT/pull/2) are in the [research principles](../principles/en.md). The paper-style product summary from #2 is now the [product README](../../product/README.md). These are the exact pre-integration sources.
+The six principles, custom engine direction, experiment scope, citations and controls in [#1](https://github.com/tianzelabs/SKIT/pull/1) and [#2](https://github.com/tianzelabs/SKIT/pull/2) are in the [research principles](../principles/en.md). The paper-style summary from #2 is preserved in the [product README at the #3 merge](https://github.com/tianzelabs/SKIT/blob/367d49c9cab126f11bf0e52f2c860155aaf09ef4/product/README.md). These are the exact pre-integration sources.
 
 - [`main-novel-home.md.txt`](../archive/integration/main-novel-home.md.txt) · `6bb48ab636414e720bbddbb4a69cdaceaeb546d54d0c8d16780c0df540688cce`
 - [`pr1-novel-home.md.txt`](../archive/integration/pr1-novel-home.md.txt) · `5a34ba75112ca311b58aa082965944bd9ef452329695bbb783c5afce35a21ca0`

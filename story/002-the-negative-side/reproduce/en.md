@@ -17,7 +17,7 @@ out=$(mktemp -d)
 python3 story/002-the-negative-side/code/reproduce.py "$out/perceptron"
 ```
 
-The command creates a new database, runs the training entry point twice, applies the diagnostic, and exports rows and a self-contained HTML file. Open `$out/perceptron/replay.zh.html` in a browser. The [archived HTML](../artifacts/replay.zh.html) works once downloaded and opened locally. The replay shows the weights, decision boundary, predictions and queryable training event at the selected step. The maintained [product directory](../../../product/README.md) generates an English replay.
+The command creates a new database, runs the training entry point twice, applies the diagnostic, and exports rows and a self-contained HTML file. Open `$out/perceptron/replay.zh.html` in a browser. The [archived HTML](../artifacts/replay.zh.html) works once downloaded and opened locally. The replay shows the weights, decision boundary, predictions and queryable training event at the selected step. The maintained [research experiment](../../../research/experiments/sql-perceptron/README.md) generates an English replay.
 
 ## Observations
 

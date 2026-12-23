@@ -2,7 +2,7 @@
 
 [中文](zh.md)
 
-The later proposals set out a custom-engine direction. The [original vision](../archive/worktree/research/VISION.md) records the original open questions.
+The later proposals set out a custom-engine direction. The [original vision](../VISION.md) records the original open questions.
 
 SKIT’s research direction is to design its own database engine for machine learning. We want the engine to represent learning state such as parameters, memories, and decision rules, execute and persist changes to that state, and replay events to verify the resulting state. Building that engine is the proposed direction. The two current prototypes run on SQLite, which provides an early experimental platform and a reproducible baseline for a future engine.
 

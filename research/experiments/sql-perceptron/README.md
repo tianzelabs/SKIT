@@ -1,8 +1,6 @@
 # SQL-first perceptron
 
-This prototype asks whether a small learning loop can be expressed as inspectable relational data and SQL. Python opens the database and sequences the steps. SQL scores, classifies, records, and applies each update. The implementation is original and follows the step-by-step teaching approach of [Karpathy's build-nanogpt](https://github.com/karpathy/build-nanogpt).
-
-Both neurons start at zero and see `(-1,-1)`, `(+1,-1)`, `(-1,+1)`, and `(+1,+1)` in order. The first coordinate determines the label. A score of zero predicts +1. On a mistake the enabled neuron adds the example scaled by its label to the weights and adds the label to its bias. The fixed holdout doubles each coordinate. The prediction was an improvement of at least 25 percentage points over the frozen control.
+This prototype asks whether a small learning loop can be expressed as inspectable relational data and SQL. It reuses the [EXP001 fixture and rules](../EXP001-perceptron/README.md). Python opens the database and sequences the steps. SQL scores, classifies, records, and applies each update. The implementation is original and follows the step-by-step teaching approach of [Karpathy's build-nanogpt](https://github.com/karpathy/build-nanogpt).
 
 ## Run and inspect
 
@@ -10,8 +8,8 @@ Use Python 3 with its standard-library SQLite module. From the repository root, 
 
 ```sh
 db_dir=$(mktemp -d)
-python3 experiments/sql-perceptron/run.py "$db_dir/skit.sqlite"
-python3 experiments/sql-perceptron/run.py "$db_dir/skit.sqlite"
+python3 research/experiments/sql-perceptron/run.py "$db_dir/skit.sqlite"
+python3 research/experiments/sql-perceptron/run.py "$db_dir/skit.sqlite"
 ```
 
 The command closes the writer and reopens the database read-only to report each held-out prediction, both correct counts, and the accuracy gap. The second command reports zero new training events. Use a new file to replay from zero.
@@ -44,12 +42,18 @@ This is one deterministic pass on a linearly separable fixture. The four holdout
 
 ## Offline replay and directional diagnostic
 
-After running the prototype, export an English offline HTML report. The exporter evaluates the separate [directional diagnostic](DIAGNOSTIC.md) against an in-memory copy. The report embeds the SQL rows it needs and opens locally in a browser.
+After running the prototype, export an English offline HTML report. The exporter evaluates the separate [directional diagnostic](DIAGNOSTIC.md) against an in-memory copy, leaving the working database intact. The report embeds the SQL rows it needs and opens locally in a browser.
 
 ```sh
-python3 experiments/sql-perceptron/report.py "$db_dir/skit.sqlite" "$db_dir/report.html"
+python3 research/experiments/sql-perceptron/report.py "$db_dir/skit.sqlite" "$db_dir/report.html"
 ```
 
 The scrubber reconstructs state from the selected training event and its connection rows. Each step links to the event keys and a query you can run against the same database. During replay, scatter predictions use the selected historical state. After the final step, held-out scatter predictions and summary counts come from the SQLite prediction views.
 
-To keep the diagnostic tables in the working database for inspection, apply `diagnostic.sql` separately using the SQLite CLI.
+To keep the diagnostic tables in the working database for inspection, apply the SQL separately.
+
+```sh
+sqlite3 "$db_dir/skit.sqlite" < research/experiments/sql-perceptron/diagnostic.sql
+```
+
+The [published chapter snapshot](../../../story/002-the-negative-side/reproduce/en.md) retains the original Chinese replay and its code.

@@ -2,6 +2,8 @@
 
 [English](en.md) · [研究](../zh.md)
 
+当前工作区将本地研究正文直接放在 [research/](../zh.md)，原本与研究区同级的工作目录移入其中。以下清单记录此前的归档导入，相关观测见[迁移时的研究现状](../status/zh.md)。
+
 本地工作树有 **43 项**。其中 25 项与本地 HEAD 一致，6 项为已跟踪的未提交修改，12 项未跟踪。档案另有 **14 份较早版本**及 **1 份迁移前核对报告**。末列是本地源文件原始字节的 SHA-256。原 README 的精确字节另存，可浏览副本将链接指向更名后的历史代理说明。所有本地工作树文件均与最后一个本地检查点的完整树逐项对过。
 
 从仓库根目录运行 `shasum -a 256 -c research/archive/SHA256SUMS` 核对 [64 项归档哈希](../archive/SHA256SUMS)。按原协议运行时，从[档案工作树](../archive/worktree/)进入。
@@ -58,7 +60,7 @@
 
 固定 main 快照中有 9 个实验文件与本地逐字节一致。发布样本的原始行、执行记录和回放见 [001](https://github.com/tianzelabs/SKIT/tree/745d2645ab2c7e72dbadc54efc3bd3a758e45c2d/001-next-character/artifacts) 和 [002](https://github.com/tianzelabs/SKIT/tree/745d2645ab2c7e72dbadc54efc3bd3a758e45c2d/002-the-negative-side/artifacts)。本次整合将两个快照的代码和产物原样迁入 [小说实验包](../../story/zh.md)。
 
-下表比较固定 product 版本。该版本的导出器在内存副本上载入诊断，本地档案版需要先向数据库载入诊断。两个 HTML 模板也不同。最新英文版本位于 [product](../../product/README.md)。
+下表比较固定 product 版本。该版本的导出器在内存副本上载入诊断，本地档案版需要先向数据库载入诊断。两个 HTML 模板也不同。维护中的英文导出器已随[感知机实验](../experiments/sql-perceptron/README.md)移到研究区。
 
 | 路径 | product 字节比较 | product SHA-256 |
 | --- | --- | --- |
@@ -106,7 +108,7 @@
 
 ## 整合来源与原件
 
-公开提案 [#1](https://github.com/tianzelabs/SKIT/pull/1) 和 [#2](https://github.com/tianzelabs/SKIT/pull/2) 的六原理、自研引擎方向、实验范围、引用和对照已并入[研究原理](../principles/zh.md)。#2 的论文式产品首页已迁入 [product](../../product/README.md)。以下为整合前的精确原稿。
+公开提案 [#1](https://github.com/tianzelabs/SKIT/pull/1) 和 [#2](https://github.com/tianzelabs/SKIT/pull/2) 的六原理、自研引擎方向、实验范围、引用和对照已并入[研究原理](../principles/zh.md)。#2 的论文式摘要保留在 [#3 合并时的产品首页](https://github.com/tianzelabs/SKIT/blob/367d49c9cab126f11bf0e52f2c860155aaf09ef4/product/README.md)。以下为整合前的精确原稿。
 
 - [`main-novel-home.md.txt`](../archive/integration/main-novel-home.md.txt) · `6bb48ab636414e720bbddbb4a69cdaceaeb546d54d0c8d16780c0df540688cce`
 - [`pr1-novel-home.md.txt`](../archive/integration/pr1-novel-home.md.txt) · `5a34ba75112ca311b58aa082965944bd9ef452329695bbb783c5afce35a21ca0`

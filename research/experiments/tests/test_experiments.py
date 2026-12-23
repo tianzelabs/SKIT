@@ -9,7 +9,7 @@ import unittest
 from contextlib import closing
 
 
-EXPERIMENTS = Path(__file__).resolve().parents[1] / "experiments"
+EXPERIMENTS = Path(__file__).resolve().parents[1]
 
 
 def run(experiment, script, *paths):
