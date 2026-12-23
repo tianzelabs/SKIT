@@ -2,6 +2,8 @@
 
 [中文](zh.md)
 
+*We’re building a data lake from scratch to see if we can grow a little intelligence in it. By tomorrow morning, a minor update to a frontier model could make our entire project obsolete. To give our researchers a reason to show up tomorrow anyway, we’re writing it all up as a light novel of absolutely no nutritional value. Thank you for visiting.*
+
 ![A professor angles a probe downward like a scalpel, sending a violet arc toward a startled database in a wizard hat](story/assets/activation-function-cover.png)
 
 “Professor, what’s that?”
