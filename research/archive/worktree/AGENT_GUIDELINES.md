@@ -8,4 +8,4 @@ Start with a question and the smallest mechanism that can answer it. Define a fa
 
 Let observations set architectural requirements. Add code, dependencies, and infrastructure only when an experiment gives them a specific purpose. Keep role and workflow details in [collaboration](collaboration/TEAM.md).
 
-Start with [current focus](collaboration/CURRENT_FOCUS.md). Use the [questions](research/QUESTIONS.md), [hypothesis register](research/HYPOTHESES.md), [experiment template](experiments/TEMPLATE.md), [journal](research/JOURNAL.md), and [architecture decisions](architecture/DECISIONS.md) to record work.
+Start with [current focus](collaboration/CURRENT_FOCUS.md). Use the [questions](research/QUESTIONS.md), [experiment template](experiments/TEMPLATE.md), [journal](research/JOURNAL.md), and [architecture decisions](architecture/DECISIONS.md) to record work.

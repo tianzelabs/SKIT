@@ -4,7 +4,7 @@
 
 The later proposals set out a custom-engine direction. The [original vision](../VISION.md) records the original open questions.
 
-SKIT’s research direction is to design its own database engine for machine learning. We want the engine to represent learning state such as parameters, memories, and decision rules, execute and persist changes to that state, and replay events to verify the resulting state. Building that engine is the proposed direction. The two current prototypes run on SQLite, which provides an early experimental platform and a reproducible baseline for a future engine.
+SKIT’s research direction is to design its own database engine for machine learning. We want the engine to represent learning state such as parameters, memories, and decision rules, execute and persist changes to that state, and replay events to verify the resulting state. Building that engine is the proposed direction.
 
 Use these principles to choose questions and design controls. For each experiment, set a falsifiable prediction, baseline, and criterion before the run, then retain the raw records for review.
 
@@ -14,12 +14,6 @@ Use these principles to choose questions and design controls. For each experimen
 4. **Intelligence is resource-constrained.** Match data access and specify time, compute, and storage limits before the experiment. Charge failures, retries, and human handoffs against the budget. A mechanism earns credit only for gains that survive these matched limits.
 5. **Complex behavior may be compressible.** Record verifiable observations, operations, and results from multistep reasoning. Train a low-cost policy to select the next operation and compare it with a full planner and a fixed rule. Use the same executor to check intermediate and final results on unseen tasks. Support for compression requires meeting a preset accuracy threshold and lowering total cost.
 6. **A group may develop capabilities its members lack individually.** Compare one agent, several independent agents that cannot communicate, and several agents that can exchange records and divide the work. Match total budget, data access, and scoring. Preliminary support requires the collaborating group to consistently solve held-out tasks that both controls fail.
-
-## Existing experiments
-
-The attention fixture verifies a causal forward pass and one output-only update with a persistent audit. The perceptron fixture compares updates with a frozen control on fixed synthetic holdouts. These results cover specific SQLite experiments. Tests of changed rules, memory intervention, budget-matched policies, and collaborative agents are still proposals.
-
-[Attention reproduction](../../story/001-next-character/reproduce/en.md) · [Perceptron reproduction](../../story/002-the-negative-side/reproduce/en.md)
 
 ## Research sources
 

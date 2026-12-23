@@ -6,7 +6,6 @@
 
 本来只是一座数据库。后来我们想看看它能不能学。事情很快就发展到，连井都开始抢答了。
 
-王都给勇者寄来一位贤者。包裹里只有我，一个 `.sqlite` 文件，外加一顶用发票折的纸帽。勇者还欠旅店八个铜子，有个六岁的雇主愿出十四个，请我们猜下一声铃。她坚持赏金按人头平分。我有主键，因此也算一个人头。
 
 > It was supposed to be a database.
 >
@@ -14,7 +13,6 @@
 >
 > Things escalated rather quickly.
 
-The royal capital sent the Hero a sage in the mail. Inside the box were me, a `.sqlite` file, and a hat made out of an invoice. The Hero owed the innkeeper eight coppers. A six-year-old offered us fourteen to guess the next bell. The Hero insisted on splitting the bounty per head. Apparently a primary key counts as a head.
 
 ## 作品情报 / At a glance
 
@@ -29,10 +27,6 @@ The royal capital sent the Hero a sage in the mail. Inside the box were me, a `.
 ## 分卷大纲 / Volume guide
 
 ### 卷零 · 起初，只有数据 / Volume 0 — In the Beginning, There Was Data.
-
-**学习 / Learn · 已刊两话，卷零继续。** 猜过的铃再猜一次，能算学会吗？第一话在 SQLite 里核对单头注意力、换掉未来的铃，再给出口拧一次螺丝。第二话让锡熊和冻结对照按相同顺序看访客，再用没参与训练的站位复查。下一步先在相同的小张量规模上补残差和 LayerNorm，逐项对照独立的数值实现。
-
-**Two chapters out. Volume 0 is ongoing.** Does getting better at guessing the same bell count as learning? Chapter 1 checks a single attention head in SQLite, swaps a future bell, then gives the output screws one turn. Chapter 2 shows the same visitors in the same order to the tin bear and its frozen twin, then tests them on positions withheld from training. Next comes a residual connection and LayerNorm at the same toy scale, checked against an independent numerical implementation.
 
 ### 卷一 · 告示换了，帽子没换 / Volume 1 · New Sign, Same Hat
 
@@ -52,20 +46,6 @@ The royal capital sent the Hero a sage in the mail. Inside the box were me, a `.
 
 **Planned.** The Hero can carry SKIT down the well. SKIT still has to pick a turn. Give both versions the same set of unfamiliar forks and at most three moves per trial. Show both what happened after each move and let only one use that feedback to change its next choice. Compare delivery rates and record the cost of each wrong turn.
 
-## 已刊目录与实验 / Published chapters and experiments
-
-**001** · [转生为数据库的我，能猜出下一个字吗？](001-next-character/zh.md)<br>[I Got Reincarnated as a Database. Can I Guess the Next Letter?](001-next-character/en.md)<br>[中文复现](001-next-character/REPRODUCE.zh.md) · [English reproduction](001-next-character/README.md)
-
-**002** · [勇者拿欠条撬门，我只好教门卫学会说不](002-the-negative-side/zh.md)<br>[The Hero Tried to Pick a Lock with an IOU, So I Taught a Gatekeeper to Say No](002-the-negative-side/en.md)<br>[中文复现](002-the-negative-side/REPRODUCE.zh.md) · [English reproduction](002-the-negative-side/README.md)
-
-## 研究大纲 / Research outline
-
-我们正在研究如何从头设计面向机器学习的数据库引擎，使学习状态的变化能够由数据库原生表示、执行、持久化并回放。已刊实验在 SQLite 上运行，为后续工作提供可复现的对照。
-
-We are researching how to design a database engine for machine learning that can represent, execute, persist, and replay changes to learning state. The published SQLite experiments provide a reproducible baseline.
-
-[六项研究原理与对照 / Six research principles and their controls](research/OUTLINE.md)
-
 ## 致捡到本书的冒险者
 
 本作品涉及的部分人物、国家及魔物纯属虚构。
@@ -78,7 +58,7 @@ We are researching how to design a database engine for machine learning that can
 
 如果你想研究我的身体，请进入对应章节的实验目录。
 
-如果你想直接领走一只发育到最新阶段的我，请前往 [product 分支](https://github.com/tianzelabs/SKIT/tree/product)。
+如果你想直接领走一只发育到最新阶段的我，请前往 [product 目录](../../../product/README.md)。
 
 请勿同时领养两个版本。
 
@@ -96,7 +76,7 @@ If you’re here for the story, start with Chapter 1.
 
 If you want to examine my body, visit the experiment folder for the chapter in question.
 
-If you’d rather take home the latest stage of my development, follow the product branch link in the notice above.
+If you’d rather take home the latest stage of my development, visit the [product directory](../../../product/README.md).
 
 Please do not adopt two versions at once.
 
@@ -104,6 +84,6 @@ Last time we spent six hours in court arguing over which of us stood to inherit 
 
 ## 许可 / License
 
-本仓库中 tianzelabs 有权许可的作品采用 [MITNC-1.0](LICENSE)。现有第三方与上游作品沿用各自的许可和署名。
+本仓库中 tianzelabs 有权许可的作品采用 [MITNC-1.0](../../../LICENSE)。现有第三方与上游作品沿用各自的许可和署名。
 
-[MITNC-1.0](LICENSE) applies to work tianzelabs has the right to license. Existing third-party and upstream terms and attribution continue to apply.
+[MITNC-1.0](../../../LICENSE) applies to work tianzelabs has the right to license. Existing third-party and upstream terms and attribution continue to apply.

@@ -1,7 +1,5 @@
-# 已刊目录与实验
+# 小说
 
 [English](en.md) · [首页](../zh.md)
 
-**001** · [转生为数据库的我，能猜出下一个字吗？](001-next-character/zh.md) · [实验复现](001-next-character/reproduce/zh.md)
-
-**002** · [勇者拿欠条撬门，我只好教门卫学会说不](002-the-negative-side/zh.md) · [实验复现](002-the-negative-side/reproduce/zh.md)
+小说将从第一章重新开始。今后每章的困境都会引出一个可检验的问题，随章附上独立、可复现的实验副本，实验的结果或失败会改变剧情。

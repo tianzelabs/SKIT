@@ -1,9 +1,9 @@
 # Research journal
 
-## 2026-12-18 — Volume 0 bootstrap
+## Volume 0 bootstrap
 
-The initial scientific feedback placed the database-as-body idea explicitly among open claims and narrowed the first test to performance on withheld inputs against a frozen control. The proposal reserves the hand calculation and update implementation for the human investigator. The remaining scientific question for independent review is whether this deliberately small task supports the intended claim about the update rule and where that claim should stop.
+Initial scientific feedback treated the database as body as an open claim. It called for evaluation on withheld inputs against a frozen control, and for the human investigator to work through the key calculation and implementation.
 
-## 2026-12-23 — EXP001 launch approval
+## Story and research reorganization
 
-Independent review found no blockers. The project owner approved [EXP001](experiments/EXP001-perceptron/README.md) in Project SKIT. The human investigator's first hand calculation and implementation are pending.
+The first two chapters and their experiments were withdrawn for a restart from Chapter 1. The [inventory](inventory/en.md) records the affected material. The [research method](method/en.md) sets out how future chapters will carry the experiment and evidence that shape their story.
