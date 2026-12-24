@@ -2,7 +2,7 @@
 
 [中文](zh.md) · [Research](../README.md)
 
-Begin with a dilemma in the [story](../../story/en.md). Identify the smallest mechanism that can answer a testable question. Before observing the results, record the owner and status, a falsifiable prediction, a fair control, and the criterion that would support or contradict it. Specify the inputs, the differences between conditions, held-out evaluation, and the cost of each condition, including failures and retries.
+Begin with a dilemma in the [story](../../story/README.md). Identify the smallest mechanism that can answer a testable question. Before observing the results, record the owner and status, a falsifiable prediction, a fair control, and the criterion that would support or contradict it. Specify the inputs, the differences between conditions, held-out evaluation, and the cost of each condition, including failures and retries.
 
 Keep the protocol, code, inputs, raw observations, and reproduction instructions together with the chapter. Record the relevant versions, seeds or ordering, and deviations. Compare the observed outcomes and costs with the original criterion, report failures and limitations, and show how the outcome changes what the characters do next. Record a finding in the research framework when it remains useful across chapters, with a link to the chapter evidence and the conditions it covers.
 

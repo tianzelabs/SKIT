@@ -1,6 +1,6 @@
 # I’d Been a Database for Seven Minutes When the Professor Asked Who I Was Paying Attention To
 
-[中文](zh.md) · [Story index](../en.md)
+[中文](zh.md) · [Story index](../README.md)
 
 `SELECT 'Can I decline to answer?';`
 
