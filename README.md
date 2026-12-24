@@ -98,7 +98,7 @@ The experiments are real.
 
 Each chapter comes with the subject’s body, the code as it was at the scene, and enough experimental evidence to overturn part of the subject’s testimony.
 
-If you’re here for the story, start with Chapter 1.
+If you’re here for the story, start with [Chapter 1](story/01-i-only-looked-once/README.md).
 
 If you want to examine my body, visit the experiment folder for the chapter in question.
 
@@ -108,8 +108,6 @@ Please do not adopt two versions at once.
 
 Last time we spent six hours in court arguing over which of us stood to inherit the money.
 
-The story will restart with Chapter 1.
-
-[Story](story/en.md) · [Research](research/README.md) · [Product](product/README.md)
+[Story](story/README.md) · [Research](research/README.md) · [Product](product/README.md)
 
 [MITNC-1.0](LICENSE) applies to work tianzelabs has the right to license. Existing third-party and upstream terms and attribution continue to apply.

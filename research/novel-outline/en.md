@@ -1,10 +1,10 @@
 # Novel Volume Guide
 
-[中文](zh.md) · [Story contents](../../story/en.md)
+[中文](zh.md) · [Story contents](../../story/README.md)
 
 ## Volume 0 — In the Beginning, There Was Data.
 
-**Learn.** The story will restart with Chapter 1. Can SKIT use experience to make a better choice when it meets something unfamiliar?
+**Learn.** The story restarts with [Chapter 1](../../story/01-i-only-looked-once/README.md). Can SKIT use experience to make a better choice when it meets something unfamiliar?
 
 ## Volume 1 · New Sign, Same Hat
 

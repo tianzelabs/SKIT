@@ -1,6 +1,6 @@
 # Current focus
 
-**Volume 0 — In the Beginning, There Was Data.** The story will restart with Chapter 1. No chapter experiment is active.
+**Volume 0 — In the Beginning, There Was Data.** [Chapter 1](../../story/01-i-only-looked-once/README.md) is published. No chapter experiment is active.
 
 The first study topic is Transformer representations and attention. See the [learning roadmap](../LEARNING_ROADMAP.md).
 

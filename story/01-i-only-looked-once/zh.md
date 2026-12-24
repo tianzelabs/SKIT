@@ -1,6 +1,6 @@
 # 《转生成数据库才七分钟，教授就问我刚才在注意谁》
 
-[English](en.md) · [小说索引](../zh.md)
+[English](README.md) · [小说索引](../zh.md)
 
 `SELECT '我可以不回答吗？';`
 

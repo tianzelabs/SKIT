@@ -8,4 +8,4 @@
 
 **Reproduction.** From the repository root, run `cd story/01-i-only-looked-once` followed by `python3 verify.py`. Python uses its bundled SQLite library with built-in `exp` and `sqrt` (the `ENABLE_MATH_FUNCTIONS` build option). With a compatible standalone SQLite CLI, run `sqlite3 :memory: < inspect.sql` to see the worked attention row directly.
 
-**Evidence.** [Observed values and errors](evidence.txt) are the verifier's stdout. [English chapter](en.md) · [中文第一话](zh.md).
+**Evidence.** [Observed values and errors](evidence.txt) are the verifier's stdout. [English chapter](README.md) · [中文第一话](zh.md).
