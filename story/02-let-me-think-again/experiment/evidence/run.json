@@ -1,0 +1,77 @@
+{
+  "protected_table_rows": {
+    "token_embedding": 12,
+    "position_embedding": 12,
+    "weight": 34,
+    "bias": 9,
+    "norm_parameter": 8,
+    "block_parameter": 1
+  },
+  "fixture_snapshot_before_sha256": "506129569908194f3745c1b442e099f5127b415045d21fef1882c01c1c113076",
+  "max_first_round_error_by_sequence": {
+    "ABC": 0.0,
+    "ABA": 0.0
+  },
+  "validation_tolerance": 1e-12,
+  "fixture_snapshot_after_sha256": "506129569908194f3745c1b442e099f5127b415045d21fef1882c01c1c113076",
+  "baseline_commit": "f98c6657f4e39ea37b47d145fe2b51b1831551e0",
+  "baseline_file_sha256": {
+    "fixture.sql": "b35fc7299863b85601127029d3e001320e0aa167e784462ca932a1e5c9634c97",
+    "block.sql": "f6c13c342a09439b8dc900dfc40bc1e52145b7bbb53fd2cdcb953a4d87ccb144"
+  },
+  "python": "3.14.3",
+  "sqlite": "3.50.4",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "binary64_mantissa_bits": 53,
+  "ulp_at_one": 2.220446049250313e-16,
+  "clock": "perf_counter_ns",
+  "benchmark_warmups": 5,
+  "benchmark_repeats": 21,
+  "max_error_by_check": {
+    "attention_row_sum": 2.220446049250313e-16,
+    "chapter1_sql": 0.0,
+    "prefix_attention": 0.0,
+    "prefix_state": 0.0,
+    "reference": 4.440892098500626e-15
+  },
+  "odd_even_lag_max": {
+    "abc_lag1": {
+      "odd": 2.382654462654683,
+      "even": 0.587648707690162
+    },
+    "abc_lag2": {
+      "odd": 1.1371291160128685,
+      "even": 2.617520032348946
+    },
+    "aba_lag1": {
+      "odd": 2.3740449447572507,
+      "even": 0.6055143855011985
+    },
+    "aba_lag2": {
+      "odd": 1.124610805841081,
+      "even": 2.454631580134753
+    }
+  },
+  "first_round_staying_at_or_below_through_128": {
+    "abc_lag1": {
+      "1e-08": 79,
+      "1e-12": 123,
+      "0.0": null
+    },
+    "abc_lag2": {
+      "1e-08": 83,
+      "1e-12": 127,
+      "0.0": null
+    },
+    "aba_lag1": {
+      "1e-08": 79,
+      "1e-12": 123,
+      "0.0": null
+    },
+    "aba_lag2": {
+      "1e-08": 83,
+      "1e-12": 127,
+      "0.0": null
+    }
+  }
+}
