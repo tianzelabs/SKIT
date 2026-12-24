@@ -1,0 +1,53 @@
+Python 3.14.3, SQLite 3.50.4, Darwin arm64
+
+A B C: stage | row lengths | max absolute error
+embedded     4,4,4 0
+q            4,4,4 0
+k            4,4,4 0
+v            4,4,4 0
+dot          1,2,3 0
+score        1,2,3 0
+numerator    1,2,3 0
+weight       1,2,3 0
+context      4,4,4 0
+projected    4,4,4 0
+residual1    4,4,4 0
+norm1        4,4,4 0
+ff_up        5,5,5 0
+ff_relu      5,5,5 0
+ff_down      4,4,4 0
+residual2    4,4,4 0
+block_output 4,4,4 0
+attention row sums: [1.0, 1.0, 1.0]
+position 1 (key, dot, score, weight): [(0, 3.0, 1.5, 0.6224593312018546), (1, 2.0, 1.0, 0.37754066879814546)]
+position 1 weighted sum: [0.6224593312018546, 0.7550813375962909, 0.6224593312018546, -0.24491866240370913]
+output[0]: [1.462380837491018, -0.911853917592373, 0.32336478727100654, -1.4278430130337758]
+output[1]: [0.587324379885595, 1.9926551421941996, -0.7917161965911441, -1.3740449447572507]
+output[2]: [1.3555095648107809, 0.8135215016807991, -0.7652027699432968, -1.382654462654683]
+
+A B A: stage | row lengths | max absolute error
+embedded     4,4,4 0
+q            4,4,4 0
+k            4,4,4 0
+v            4,4,4 0
+dot          1,2,3 0
+score        1,2,3 0
+numerator    1,2,3 0
+weight       1,2,3 0
+context      4,4,4 0
+projected    4,4,4 0
+residual1    4,4,4 0
+norm1        4,4,4 0
+ff_up        5,5,5 0
+ff_relu      5,5,5 0
+ff_down      4,4,4 0
+residual2    4,4,4 0
+block_output 4,4,4 1.11e-16
+attention row sums: [1.0, 1.0, 1.0]
+output[0]: [1.462380837491018, -0.911853917592373, 0.32336478727100654, -1.4278430130337758]
+output[1]: [0.587324379885595, 1.9926551421941996, -0.7917161965911441, -1.3740449447572507]
+output[2]: [1.2271906288620624, 0.9502543764382309, -0.5051551744819828, -1.6055383720055671]
+
+Prefix max absolute change: 0
+Last output max absolute change: 0.260047595461
+All checks passed.
