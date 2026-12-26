@@ -1,6 +1,8 @@
 # The Professor Told Me to Think Again, So I Thought It Over 128 Times
 
-[中文](zh.md) · [Story index](../README.md) · [Previous episode](../01-i-only-looked-once/README.md)
+[中文](zh.md) · [Earlier drafts](../README.md) · [Related earlier draft](../i-only-looked-once/README.md)
+
+> Earlier draft outside the current story continuity.
 
 When the baker took down the shutters, the bottom board knocked twice. First a thud, then a crack. On the windowsill I waited for the third sound. Where I used to live, that was the sound of a bowl being set down by my bed, always with the chip turned toward the wall.
 
@@ -133,11 +135,3 @@ She weighed the empty mug in her hand.
 “How would you look it up?”
 
 I didn't answer straight away. Downstairs the apprentice drew a great breath. I waited for him to finish his whistle.
-
-## Appendix · The Records Under the Cups
-
-Group D uses two replayable inputs, ABC and ABA. Token and position embeddings are added once at the start. The experiment then applies Episode One's block with the same fixed weights to the entire previous state on each pass through round 128. On round one the largest last-position difference between the two runs is about 0.26005. In the archived SQLite floating-point run it reads as zero from round 34 onward. [Round-by-round measurements](experiment/evidence/round_metrics.csv)
-
-Both full-state trajectories keep changing after that. For both inputs, the maximum component difference from the preceding round stays at or below 1e-8 starting at round 79 and 1e-12 starting at round 123. For the difference from two rounds earlier, the corresponding rounds are 83 and 127. Those ranges end at round 128, the end of the observation window. The run did not decode cards, train weights, or score matches. The wager dramatizes a question about provenance when two slips carry equal last-position outputs. The first round of numerical equality can vary with platform and evaluation order.
-
-[Reproduction and archived evidence](experiment/en.md) · [Protocol recorded before the run (Chinese)](experiment/protocol.md)

@@ -14,5 +14,5 @@ At a fixed task, quality target, and level of information access, compare the co
 
 - **Framework** · [Intelligence Product](architecture/INTELLIGENCE_PRODUCT.md), [Intelligence Lake](architecture/INTELLIGENCE_LAKE.md), [Database Body](architecture/DATABASE_BODY.md), [Neural Plasticity](architecture/NEURAL_PLASTICITY.md), [Runtime](architecture/RUNTIME.md), and [architecture decisions](architecture/DECISIONS.md).
 - **Research practice** · [Method](method/en.md), [open questions](QUESTIONS.md), [learning roadmap](LEARNING_ROADMAP.md), [glossary](GLOSSARY.md), and [references](REFERENCES.md).
-- **Story** · [Volume outline, neural network lessons, and SKIT Engine prototype plan](novel-outline/en.md). Episode experiments are published with the [story](../story/README.md).
+- **Story** · [Volume outline and Chapter One course guide](novel-outline/en.md). Find the [story contents and earlier drafts](../story/README.md).
 - **Research record** · [Current focus](collaboration/CURRENT_FOCUS.md), [team](collaboration/TEAM.md), [journal](JOURNAL.md), and [archive inventory](inventory/en.md).

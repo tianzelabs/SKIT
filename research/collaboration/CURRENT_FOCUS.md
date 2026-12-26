@@ -1,7 +1,7 @@
 # Current focus
 
-**Volume 0 — In the Beginning, There Was Data.** The [first episode](../../story/01-i-only-looked-once/README.md) studies single-head causal attention. The [second episode](../../story/02-let-me-think-again/README.md) records 128 rounds with a shared frozen block and its reference checks. No new experiment is active.
+**Volume 0 — In the Beginning, There Was Data.** Chapter One begins with Karpathy’s micrograd lecture, from scalar functions and derivatives to a computation graph. The [course outline](../novel-outline/en.md) maps the sequence through the eight lectures and a separate GPT-2 capstone. The next step is to follow the first micrograd segment and check its derivatives by hand. No new experiment is active.
 
-The planned next lesson asks whether one neuron's error-driven weight update changes later behavior compared with a frozen copy. The chapter works toward a usable SKIT Engine prototype. [Chapter outline and acceptance requirements](../novel-outline/en.md)
+The former SQLite attention and frozen-weight recurrence experiments are in [Git history](https://github.com/tianzelabs/SKIT/tree/4a4f3291c10124abd250860d528f74db54f2160b/story). The [earlier fiction drafts](../../story/drafts/README.md) have a separate reading entry.
 
-The human investigator chooses the next experiment. [Research question and approach](../README.md) · [Research method](../method/en.md)
+[Research question and approach](../README.md) · [Research method](../method/en.md)

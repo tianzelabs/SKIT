@@ -2,6 +2,10 @@
 
 [English](en.md) · [研究](../zh.md)
 
+## 从第一章课程路线撤下
+
+发布树撤下 SQLite 单头注意力实验与 EXP-002 D 组（共享冻结块重复计算 128 轮），包括实现、输入、证据及复现附页。两篇正文作为非正篇旧稿保留。[旧稿入口](../../story/drafts/zh.md) · [上一版本中的实验文件](https://github.com/tianzelabs/SKIT/tree/4a4f3291c10124abd250860d528f74db54f2160b/story)
+
 ## 为小说重启而撤下
 
 | 材料 | 范围 |

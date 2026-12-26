@@ -4,51 +4,113 @@
 
 ## Volume 0 — In the Beginning, There Was Data.
 
-**Learn.** Can SKIT use experience to make a better choice when it meets something unfamiliar? This chapter uses next-token prediction as a reference task for learning how to construct, check, and run a model. The wider question concerns the costs of developing and using capabilities across tasks. [Research question and approach](../README.md)
+**Learn.** Can SKIT use experience to make a better choice when it meets something unfamiliar? The first chapter builds the foundations for asking that question. [Research question and approach](../README.md)
 
 ### Chapter One — Reincarnated as a Database, I’m Being Made to Learn How to Become a GPT from Scratch
 
-Working title. The three cards are a teaching aid for the first two lessons. After 128 passes, SKIT asks why thinking so many times taught it nothing. The professor puts away the cards and gives it one number it is allowed to change. The chapter follows the resulting neural-network lessons toward a usable SKIT Engine prototype.
+Working title. The professor’s first assignment is one function, one input, and one slope. SKIT would rather be asked something that sounds more like intelligence. It has to finish the worksheet first.
 
-#### Episodes with recorded experiments
+Follow the eight lectures in Karpathy’s syllabus in order, then his separate GPT-2 (124M) reproduction video as the capstone. Use Python and PyTorch directly. In each segment, reproduce and explain the course mechanism before asking the data-engineering question. These questions are open prompts for later work. Titles and scenes are fictional working drafts. Each table groups consecutive video chapters in our words. Links point to the first official timestamp in each group, checked against the video descriptions, with the accompanying notebooks, exercises, or code linked per lecture. [Karpathy’s syllabus](https://karpathy.ai/zero-to-hero.html) · [Course repository](https://github.com/karpathy/nn-zero-to-hero)
 
-1. [I’d Been a Database for Seven Minutes When the Professor Asked Who I Was Paying Attention To](../../story/01-i-only-looked-once/README.md). A single-head causal block in SQLite shows which positions contribute. Swapping the last symbol leaves the first two outputs unchanged in the fixture. The engine can build on explicit inputs and inspectable intermediate states. [Episode One verification](../../story/01-i-only-looked-once/experiment.md)
-2. [The Professor Told Me to Think Again, So I Thought It Over 128 Times](../../story/02-let-me-think-again/README.md). EXP-002 Group D adds embeddings once and applies the same frozen block to its own output. The last-position values of the two test inputs become equal in this floating-point run, while the full states keep changing. The loop is a teaching comparison for repetition with fixed parameters. GPT-2 stacks blocks with distinct per-layer parameters. The evidence gives the engine a recurrent trace and a control to compare against the first weight update. [Group D evidence](../../story/02-let-me-think-again/experiment/en.md) · [Original GPT-2 model](https://github.com/openai/gpt-2/blob/master/src/model.py)
+#### 1. micrograd
 
-The third through fifth prior explorations remain candidate controls or side studies. Their numbering is separate from the episodes below. Their publication and any claims about them require their own checked records.
+[Official video](https://www.youtube.com/watch?v=VMj-3S1tku0) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/tree/master/lectures/micrograd)
 
-#### Lessons to plan
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:08:08](https://www.youtube.com/watch?v=VMj-3S1tku0&t=488s) | The Professor Gave Me One Number to Worry About | Plot a scalar function, estimate its derivative, then perturb one input at a time in a multi-input expression. Check against hand derivatives. | What input and step size must a numerical check record? |
+| [00:19:09](https://www.youtube.com/watch?v=VMj-3S1tku0&t=1149s) | My Arithmetic Now Has a Family Tree | Build and draw the Value graph, work a chain-rule example backward, then follow the single-step preview and the neuron example. Annotate local and accumulated derivatives. | Which dependencies and intermediate values would let someone reconstruct the backward pass? |
+| [01:09:02](https://www.youtube.com/watch?v=VMj-3S1tku0&t=4142s) | I Blamed the Same Node Twice | Implement local backward rules and reverse topological traversal. Fix gradient accumulation where a node is reused, extend the primitives through tanh, then compare with PyTorch. | How can a trace distinguish a reused value from two equal-valued nodes? |
+| [01:43:55](https://www.youtube.com/watch?v=VMj-3S1tku0&t=6235s) | One Step Down, Please | Build the MLP, tiny dataset and loss, collect parameters and follow the manual descent loop. Save a step’s gradients and the losses before and after it. | What state identifies one reproducible update? |
 
-Titles and episode boundaries can change with the evidence. Before each run, fix the hypothesis, comparator, and acceptance threshold or tolerance. Keep adverse outcomes. Each row proposes a lesson and an engine capability to evaluate.
+#### 2. makemore I · Bigram
 
-| Working episode and scene | Research question and smallest comparison | Evidence and engine contribution |
-| --- | --- | --- |
-| 3 · Why Didn’t I Learn Anything After Thinking 128 Times? The professor gives SKIT a neuron and permission to change a weight. | Can an error-driven update change later predictions? Derive a step for one neuron by hand, then compare updating and frozen copies on the same examples and held-out inputs. | Record the update, before/after weights, predictions and held-out errors. Add versioned parameters and one inspectable update. |
-| 4 · Apparently, Blame Travels Backward. SKIT tries to work out which operation caused the mistake. | Can a micrograd-style scalar graph account for a gradient through a shared intermediate? Compare reverse-mode accumulation on a tiny graph with hand derivatives and finite differences at smooth points. | Keep node values, edges and accumulated gradients, including the shared branch. Add an inspectable computation and update trace. |
-| 5 · The Professor Says One Letter Isn’t Enough Evidence. SKIT tries guessing with a longer context. | Does a small MLP with a fixed context improve held-out next-character loss over a bigram? Use identical character data and splits, record parameter and compute budgets, and show each method’s cost. | Save held-out loss, counts, budgets and samples. Add batching, scoring, and a baseline for later models. |
-| 6 · I Was Told to Read the Words, So I Took Them Apart. SKIT asks why the same text arrives as different numbers. | Can tokenization and embedding lookup be reproduced? Compare a tiny byte-pair encoding fixture and token/position lookups with a reference, including unseen text containing non-ASCII characters. | Save merge rules, expected IDs, round trips, lookup rows and tensor shapes. Add a versioned tokenizer and embeddings. |
-| 7 · Professor, Why Do I Need More Than One Head? SKIT revisits attention with a sentence. | Does a minimal two-head causal implementation match a tensor reference? Perturb only a suffix and check earlier outputs as well as each head and the combined projection. | Save head-specific scores, masks, outputs and differences. Add a checked multi-head causal operator. |
-| 8 · Every Floor Has Its Own Professor. SKIT discovers the instructions can differ between floors. | Do a full GPT-2-style block and two independently parameterized blocks match a reference? Check normalization, attention, the GELU feed-forward path and residuals before stacking the blocks. | Compare layer traces and logits, and verify parameter identities per block. Add a loader and executor for a stack, with token/position embeddings, final normalization and an output projection tied to token embeddings in the GPT-2 configuration. |
-| 9 · I Wrote the Next Line Without Her Help. The professor asks SKIT to close its book and resume from a saved state. | Can a tiny GPT train from a fresh initialization and generate after reload? Fix data, split, seed and budget. Compare training with a frozen baseline and continuation with an uninterrupted short run. | Keep checkpoints, held-out loss, update traces, fixed-prompt logits and generated token IDs. Add training, checkpoint restore, and bounded generation. |
-| 10 · My Homework Came Back with an Execution Plan. SKIT asks where its time went. | Where does a verified forward pass spend time and memory? Profile a small fixed workload and compare two candidate plans for the same computation. Set correctness tolerances before timing. | Record per-stage elapsed time, memory, operations, data movement and dispersion across repeats. Add execution diagnostics and a concrete basis for investigating plan changes. |
+[Official video](https://www.youtube.com/watch?v=PaCmpygFfXo) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part1_bigrams.ipynb)
 
-The foundations follow Karpathy’s lessons on micrograd and makemore. The GPT-2 construction and training path uses his step-by-step reproduction and the original architecture as references. SKIT’s comparisons, lesson boundaries, and delivery targets are its own. [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) · [build-nanogpt](https://github.com/karpathy/build-nanogpt) · [Let’s reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) · [OpenAI GPT-2](https://github.com/openai/gpt-2)
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:03:03](https://www.youtube.com/watch?v=PaCmpygFfXo&t=183s) | The Names Started Pairing Themselves Up | Inspect the names, count adjacent characters in a dictionary and a tensor, then check a row and the shared boundary marker. | How should corpus and boundary conventions be versioned with the counts? |
+| [00:24:02](https://www.youtube.com/watch?v=PaCmpygFfXo&t=1442s) | A Name Came Out of the Ledger | Sample, reproduce broadcasted row normalization, compute negative log likelihood, then smooth the counts. Check row sums and the loss on a short name. | When can repeated normalization be replaced by a stored distribution? |
+| [01:02:57](https://www.youtube.com/watch?v=PaCmpygFfXo&t=3777s) | Apparently a Row Can Be a Neural Network | Create examples and one-hot inputs, derive the linear scores and softmax, then train with the vectorized loss and sample again. Check row selection against multiplication. | What must be recorded to compare the cost of the count and learned paths? |
 
-#### Reference, engine, and actual executor
+#### 3. makemore II · MLP
 
-The SQL constraint applies to what SKIT says aloud in the story. Experiments can mix Python and SQL from the start. PyTorch can supply a reference or perform training. Keep the independent reference path reproducible. In the engine path, SKIT owns the model and weight versions, operation definitions and dependencies, run state, and execution dispatch. A backend can carry out the numeric work. For each stage record who owns and writes the state and what actually runs the operation, such as Python scalar code, SQLite, or PyTorch on a named device. A run delegated to PyTorch counts as PyTorch computation. SQL training is optional.
+[Official video](https://www.youtube.com/watch?v=TCH_1BHY58I) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part2_mlp.ipynb)
 
-Study Python and SQL alongside possible additions such as a language, intermediate representation, compiler, or execution engine. The experiments should earn each addition by showing a concrete need. No new language has been chosen.
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:01:48](https://www.youtube.com/watch?v=TCH_1BHY58I&t=108s) | The Professor Lent Me a Longer Memory | Follow the Bengio example into context windows, embedding lookup and hidden-layer views, then produce logits and compare explicit loss with cross entropy. | Which views share storage and which transformations copy it? |
+| [00:37:56](https://www.youtube.com/watch?v=TCH_1BHY58I&t=2276s) | I Memorized the Homework First | Overfit a batch, train with minibatches and scan learning rates, then reproduce the train/dev/test split. Record batch loss and which names belong to each split. | How can another reader replay a batch and audit the split? |
+| [01:00:49](https://www.youtube.com/watch?v=TCH_1BHY58I&t=3649s) | The Characters Asked for a Bigger Room | Follow the wider hidden layer, embedding plot, larger embeddings and sampling. Keep the validation scores and parameter counts by configuration. | Can quality and storage be compared from one run record? |
 
-#### Chapter One product requirements (planned)
+#### 4. makemore III · Activations, gradients, and BatchNorm
 
-Ship a usable SKIT Engine prototype by the end of Chapter One. Its first user is an English-speaking reader who wants to train a small model and see which operations actually ran. The release needs an English quickstart, supported environment and dependencies, a reproducible fixture, and clear run outputs. The following are acceptance paths for the release.
+[Official video](https://www.youtube.com/watch?v=P6sfmUTpUmc) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part3_bn.ipynb)
 
-1. **Train a tiny GPT from scratch.** Open the quickstart, use the supplied small corpus with a fixed split and seed, start with fresh weights, and run a short, budgeted training job. Inspect losses and parameter updates, and compare held-out loss with the frozen baseline under the published criterion. Close the process and reload the checkpoint in a new one. Check fixed-prompt logits within the preset tolerance and generate a bounded continuation. For a short resume check, restore the optimizer and data/RNG state and compare with the uninterrupted run. Expose which component computed each stage.
-2. **Import and run GPT-2 124M.** Import real pretrained weights with source, version and tensor mapping recorded. Verify full tensor coverage, tokenizer IDs, embeddings, all 12 blocks layer by layer, final normalization and logits on fixed prompts against an independent reference at stated precision and tolerances. Generate a bounded continuation and check greedy token IDs on agreed prompts. Record backend, device, timing and peak memory. This is the full-model inference target.
-3. **Assess full-scale training resources separately.** State the target token count and quality criterion, and estimate compute, device memory, storage, data throughput, elapsed time and cost from a short measured run with the assumptions and uncertainty attached. Full-scale from-scratch GPT-2 124M training is outside Chapter One acceptance. The prototype, tests and resource estimates here are plans.
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:04:19](https://www.youtube.com/watch?v=P6sfmUTpUmc&t=259s) | I Was Confidently Wrong Before Breakfast | Reproduce the initial-loss diagnosis, tanh saturation and fan-in initialization. Compare initial loss and activation histograms. | What statistics are enough to diagnose a bad initialization after the fact? |
+| [00:40:40](https://www.youtube.com/watch?v=P6sfmUTpUmc&t=2440s) | The Whole Batch Had to Stand Together | Build BatchNorm and distinguish minibatch statistics from running statistics for inference. Check normalized values and what changes between modes. | Which statistics belong in a reusable checkpoint? |
+| [01:18:35](https://www.youtube.com/watch?v=P6sfmUTpUmc&t=4715s) | Even My Gradients Got a Medical Chart | Refactor into PyTorch-style layers; plot activations, gradients and update-to-parameter ratios, then reintroduce BatchNorm. Keep plots at matched steps. | Which diagnostics justify their collection and storage cost? |
 
-Profiling leads to a **Query Optimizer** question. With parameters, inputs and computation semantics fixed, can a different execution plan lower time, memory or data movement while preserving the checked outputs? The longer-term research question allows different implementations of a capability and compares their costs at matched task quality and information access. [Cost-comparison method](../method/en.md)
+#### 5. makemore IV · Backpropagation by hand
+
+[Official video](https://www.youtube.com/watch?v=q8SA3rM6ckI) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part4_backprop.ipynb) · [Exercise notebook](https://colab.research.google.com/drive/1WV2oi2fh9XXyldh02wupFQX0wh5ZC-z-)
+
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:13:01](https://www.youtube.com/watch?v=q8SA3rM6ckI&t=781s) | The Professor Took Away My Backward Button | Follow exercise 1 from primitive operations through the graph. Compare intermediate gradients with autograd and note the later variance-convention digression. | Can the first divergent intermediate be located from the saved trace? |
+| [01:26:31](https://www.youtube.com/watch?v=q8SA3rM6ckI&t=5191s) | The Backward Steps Started Taking the Stairs | Follow exercises 2 and 3, deriving fused backward expressions for cross entropy and BatchNorm. Compare gradient tensors against exercise 1. | Which intermediates could be dropped or recomputed at the same accuracy? |
+| [01:50:02](https://www.youtube.com/watch?v=q8SA3rM6ckI&t=6602s) | I Finally Put the Button Back Together | Assemble exercise 4 and compare all parameter gradients and a training step with the autograd path. | What should a comparison log capture about kernels and precision? |
+
+#### 6. makemore V · WaveNet-style hierarchy
+
+[Official video](https://www.youtube.com/watch?v=t3YJ5hKiMQ0) · [Notebook or code](https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part5_cnn1.ipynb)
+
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:06:56](https://www.youtube.com/watch?v=t3YJ5hKiMQ0&t=416s) | My Network Needed Shelves | Correct the learning-rate plot and reorganize code into layers and containers. Check layer outputs and train/eval modes. | How do we record which layer produced a tensor and in which mode? |
+| [00:17:11](https://www.youtube.com/watch?v=t3YJ5hKiMQ0&t=1031s) | Eight Letters Wouldn’t Fit on One Shelf | Follow the WaveNet overview, extend context to eight, rerun the baseline, and build the hierarchical version. Trace tensor shapes at each grouping. | Can equivalent layouts reduce copies while preserving the grouping? |
+| [00:37:41](https://www.youtube.com/watch?v=t3YJ5hKiMQ0&t=2261s) | The Wrong Dimension Spoiled the Whole Batch | Run the first training pass, locate the BatchNorm axis bug, rerun, then follow the scale-up, harness and dilation discussion. Save the before/after shape and loss traces. | Which recorded shape checks would catch this regression? |
+
+#### 7. GPT from scratch
+
+[Official video](https://www.youtube.com/watch?v=kCc8FmEb1nY) · [Notebook or code](https://colab.research.google.com/drive/1JMLa53HDuA-i7ZBmqV7ZnA3c_fvtXnx-)
+
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:07:52](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=472s) | Shakespeare Arrived in Batches | Read the corpus, encode characters and split data, then construct next-character batches and train and sample the bigram baseline. Verify shifted targets. | What data and ordering make a sequence batch reproducible? |
+| [00:42:13](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=2533s) | Everyone Can Talk, in Order | Move from averaging prefixes in loops to matrix aggregation and masked softmax, then add positions and scaled self-attention. Check the averaging equivalence and suffix isolation. | What would make a causal dependency visible in an execution trace? |
+| [01:19:11](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=4751s) | One Head Started a Committee | Insert a head, split into multiple heads, then add feed-forward layers, residuals, LayerNorm and dropout. Train and sample; check head shapes, held-out loss and output IDs. | Which measurements explain where a decoder spends time and memory? |
+
+#### 8. GPT Tokenizer
+
+[Official video](https://www.youtube.com/watch?v=zduSFxRajkE) · [Notebook or code](https://colab.research.google.com/drive/1y0KnCFZvGVf_odSfcNAws6kcDD7HsI0L) · [minBPE exercises](https://github.com/karpathy/minbpe/blob/master/exercise.md)
+
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:05:50](https://www.youtube.com/watch?v=zduSFxRajkE&t=350s) | One Character Was Several Bytes in Disguise | Use the tokenizer examples, inspect Unicode code points and compare encodings. Check bytes for the same multilingual string. | What encoding metadata is needed for stable ingestion? |
+| [00:23:50](https://www.youtube.com/watch?v=zduSFxRajkE&t=1430s) | My Vocabulary Started with a Pair | Train byte-pair merges, then implement decoding before encoding as shown. Save merge ranks and test round trips on unseen strings. | What tokenizer state must travel with stored token IDs? |
+| [00:57:36](https://www.youtube.com/watch?v=zduSFxRajkE&t=3456s) | The Professor Put a Fence Around the Punctuation | Add regex pre-splitting, inspect tiktoken and GPT-2’s encoder, then check special-token policies in the minBPE exercise. | What compatibility checks should run when a vocabulary or policy changes? |
+| [01:28:42](https://www.youtube.com/watch?v=zduSFxRajkE&t=5322s) | The Same Sentence Came Back with a Different Bill | Follow SentencePiece, vocabulary selection and adding tokens, then revisit tokenization quirks. Compare token counts for the same multilingual inputs. | How should we report compression alongside context and compute costs? |
+
+#### Capstone · Let’s reproduce GPT-2 (124M)
+
+[Official video](https://www.youtube.com/watch?v=l8pRSuU81PU) · [Notebook or code](https://github.com/karpathy/build-nanogpt)
+
+| Official start | Working scene title | Course segment and check | Follow-up question |
+| --- | --- | --- | --- |
+| [00:03:39](https://www.youtube.com/watch?v=l8pRSuU81PU&t=219s) | The Professor Lent Me Somebody Else’s Weights | Inspect the released checkpoint, build the GPT-2 module, load weights, compute logits, and sample. Check tensor mappings and fixed-prompt logits before generating. | Which provenance and shape checks make an import auditable? |
+| [00:45:50](https://www.youtube.com/watch?v=l8pRSuU81PU&t=2750s) | I Was Allowed to Overfit One Batch | Build token batches and loss, overfit one batch, add the small loader, then follow weight tying and initialization. Record loss and check the shared parameter. | How do we pin a batch, initialization and tied parameter identity in a replay? |
+| [01:22:18](https://www.youtube.com/watch?v=l8pRSuU81PU&t=4938s) | The Stopwatch Was Grading Me Now | Follow GPU timing and TF32, mixed precision, compilation, fused attention and vocabulary padding in order. Record timings and numerical differences on a fixed workload. | Which measured costs suggest a later execution-plan comparison? |
+| [02:14:55](https://www.youtube.com/watch?v=l8pRSuU81PU&t=8095s) | The Homework No Longer Fit on One Desk | Follow AdamW and clipping, warmup and cosine decay, batch sizing and fused optimizer, accumulation, then DDP. Record a learning-rate and effective-batch trace. | How can a log distinguish optimization steps from data-parallel and accumulation work? |
+| [03:10:21](https://www.youtube.com/watch?v=l8pRSuU81PU&t=11421s) | The Professor Asked to See the Exam Papers | Follow FineWeb-Edu shards, validation split, loss and sampling, then HellaSwag and launch. Read the reported overnight results and the closing llm.c comparison. Keep data versions and label local checks separately from the lecture run. | Which data and evaluation records let us compare two runs on equal terms? |
+
+#### Chapter-end course materials (planned)
+
+Provide a bilingual study guide and a runnable course reproduction with upstream revisions, environment, inputs, and representative checks. An English-speaking reader should be able to open the guide, reproduce a micrograd gradient check, then train and sample the small course GPT, and try the capstone’s pretrained checkpoint and bounded training steps as their hardware permits. Keep assignment evidence such as gradient comparisons, loss curves, sample settings, and timing runs. Identify any hardware-dependent capstone steps left unrun and attribute the lecturer’s reported full-run results separately. The chapter’s deliverable is the course reproduction. The learning engine remains a [long-term research direction](../VISION.md).
+
+If verified runs reveal a bottleneck, ask a follow-up **Query Optimizer** question. Can a different execution plan lower measured costs for the same computation and precision requirements? The wider [minimum-cost question](../method/en.md) can compare different methods at matched task quality and information access.
 
 ## Volume 1 · New Sign, Same Hat
 

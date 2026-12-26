@@ -2,6 +2,10 @@
 
 [中文](zh.md) · [Research](../README.md)
 
+## Withdrawn from the Chapter One course sequence
+
+The SQLite single-head attention experiment and EXP-002 Group D (128 passes of a frozen shared block) were removed from the release tree, including their implementations, inputs, evidence, and reproduction appendices. The two drafts are still readable outside the current story continuity. [Earlier drafts](../../story/drafts/README.md) · [Experiment files at the prior revision](https://github.com/tianzelabs/SKIT/tree/4a4f3291c10124abd250860d528f74db54f2160b/story)
+
 ## Withdrawn for the story restart
 
 | Material | Scope |
