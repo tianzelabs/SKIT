@@ -1,9 +1,5 @@
 # Learning roadmap
 
-1. Start with the Transformer. Trace how token embeddings and position information enter the model, then work through one self-attention head by hand to see how it combines information across positions. Read [Vaswani et al., *Attention Is All You Need* (2017)](https://arxiv.org/abs/1706.03762).
-2. After human approval, implement the mechanism and compare a trace with the hand calculation.
-3. Compare behavior on held-out inputs against a matched control. Consider whether storage or retrieval could account for the difference before attributing the result to learning.
+Chapter One follows Karpathy’s *Neural Networks: Zero to Hero* syllabus. Start with scalar functions, derivatives, and computation graphs in micrograd. Follow the five makemore lectures, build GPT, and study its tokenizer. Then follow Karpathy’s separate GPT-2 (124M) reproduction as the capstone. [Official syllabus](https://karpathy.ai/zero-to-hero.html)
 
-Keep architecture and training objective distinct. The architecture specifies how the model computes representations, and the objective specifies what training optimizes. Next-token prediction serves as a reference task for studying those mechanisms. SKIT's research goal is to test whether a data system can develop measurable capabilities through experience.
-
-Questions about retention and persistent representations remain open. See the [method](method/en.md) for how to choose and record a chapter experiment.
+The outline maps the topics to the original video segments, proposes checks and story scenes, and records the data-engineering questions they raise. [English](novel-outline/en.md) · [中文](novel-outline/zh.md)

@@ -96,11 +96,11 @@ Some of the people, countries, and monsters in this story are fictional.
 
 The experiments are real.
 
-Each chapter comes with the subject’s body, the code as it was at the scene, and enough experimental evidence to overturn part of the subject’s testimony.
+Chapter One follows Karpathy’s neural network lessons. The course guide maps each scene to the code and exercises that inspired it.
 
-If you’re here for the story, start with [Chapter 1](story/01-i-only-looked-once/README.md).
+If you’re here for the story, visit the [story contents](story/README.md).
 
-If you want to examine my body, visit the experiment folder for the chapter in question.
+If you want to see what the professor has assigned, visit the [Chapter One outline](research/novel-outline/en.md).
 
 If you’d rather take home the latest stage of my development, visit the [product directory](product/README.md).
 

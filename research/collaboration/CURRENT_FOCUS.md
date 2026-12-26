@@ -1,7 +1,7 @@
 # Current focus
 
-**Volume 0 — In the Beginning, There Was Data.** [Chapter 1](../../story/01-i-only-looked-once/README.md) is published. No chapter experiment is active.
+**Volume 0 — In the Beginning, There Was Data.** Chapter One begins with Karpathy’s micrograd lecture, from scalar functions and derivatives to a computation graph. The [course outline](../novel-outline/en.md) maps the sequence through the eight lectures and a separate GPT-2 capstone. The next step is to follow the first micrograd segment and check its derivatives by hand. No new experiment is active.
 
-The first study topic is Transformer representations and attention. See the [learning roadmap](../LEARNING_ROADMAP.md).
+The former SQLite attention and frozen-weight recurrence experiments are in [Git history](https://github.com/tianzelabs/SKIT/tree/4a4f3291c10124abd250860d528f74db54f2160b/story). The [earlier fiction drafts](../../story/drafts/README.md) have a separate reading entry.
 
-The open question is whether experience can change behavior and improve performance on unseen inputs. See the [research questions](../QUESTIONS.md) and [method](../method/en.md) for criteria when the human investigator chooses the next question.
+[Research question and approach](../README.md) · [Research method](../method/en.md)

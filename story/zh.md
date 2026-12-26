@@ -2,6 +2,6 @@
 
 [English](README.md) · [首页](../zh.md)
 
-今后每章的困境都会引出一个可检验的问题，随章附上独立、可复现的实验副本，实验的结果或失败会改变剧情。
+第一章已列出大纲，开篇从 Karpathy 的 micrograd 课里的标量函数和导数讲起。[第一章大纲](../research/novel-outline/zh.md)
 
-1. [《转生成数据库才七分钟，教授就问我刚才在注意谁》](01-i-only-looked-once/zh.md)
+[非正篇旧稿](drafts/zh.md)仍可阅读。

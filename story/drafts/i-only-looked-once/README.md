@@ -1,6 +1,8 @@
 # I’d Been a Database for Seven Minutes When the Professor Asked Who I Was Paying Attention To
 
-[中文](zh.md) · [Story index](../README.md)
+[中文](zh.md) · [Earlier drafts](../README.md)
+
+> Earlier draft outside the current story continuity.
 
 `SELECT 'Can I decline to answer?';`
 
@@ -119,45 +121,3 @@ Downstairs, the baker was stacking his trays. I waited for the last clink, then 
 `SELECT 'I was listening to the bakery.';`
 
 She didn’t reach for the form again. She opened the window a finger’s width. Outside, someone called good night to the baker. I heard it through the gap and said `SELECT 'Good night.';` too. Nobody had asked me to answer. I just wanted to say it.
-
-## Appendix · The Slip the Professor Tucked into My License
-
-The story ends at the windowsill. If you want to see how we got the marks the Hero held up, here’s the experiment. The ink marks from the story are numbers in SQLite tables here. Start with the middle card.
-
-### Where Those Two Rows Came From
-
-Give the card four numbers and the seat four more, then add them. SQLite keeps a seat and a feature index beside each number. It matches indices to multiply entries, then groups the products to add them up. For instance, `B` starts with `(0,1,0,0)`. Its seat, number **1** because we start counting at zero, adds `(0,0,0,1)`, giving `(0,1,0,1)`. Fixed matrices turn each seat’s four numbers into three slips with different jobs. The query `Q` says what it’s looking for, the key `K` is used to score the match, and the value `V` carries the data that actually goes into the mix.
-
-With [the numbers on the table](fixture.sql), seat 1 has query `(0,1,1,1)`. The first two keys are `(1,1,1,1)` and `(0,1,0,1)`. Multiply matching components and add to get dot products of **3** and **2**. Divide each by `√4 = 2` for scores of **1.5** and **1**. Seat 2 is in the future, so SQL leaves that pair out of the score table.
-
-Subtract the row’s highest score, `1.5`, from both scores and exponentiate to get `1` and `exp(-0.5)`. The largest exponent is now zero, which keeps a large positive score from blowing up the exponential. Divide each result by their sum to get `a ≈ 0.622459` and `b ≈ 0.377541`. The two value slips say `(1,0,1,-1)` and `(0,2,0,1)`, so their weighted sum is
-
-```text
-a × (1,0,1,-1) + b × (0,2,0,1)
-  = (a, 2b, a, b-a)
-  ≈ (0.622459, 0.755081, 0.622459, -0.244919)
-```
-
-“We aren’t done yet.” The professor drew two lines on the back of the slip.
-
-```text
-symbol + position → X → Q/K/V → causal scores → softmax → weighted sum → output projection
-add the projection to X → LayerNorm → 4→5→4 feed-forward → add its input back → LayerNorm
-```
-
-The output projection sends the four mixed numbers through one more matrix. Each residual addition brings back the input to its branch. After each addition, LayerNorm takes the four numbers at the current seat, subtracts their mean, divides by `√(population variance + 0.00001)`, and applies a gain and shift per feature. In between, the feed-forward branch uses the same parameters at every seat. It expands four dimensions to five and adds biases, clips negatives to zero with ReLU, then projects back down to four and adds biases again.
-
-The professor bookmarked section 3 of Vaswani and colleagues’ 2017 paper. Its diagram has an encoder and decoder, multiple attention heads, a branch that lets the decoder read from the encoder, and sinusoidal position encodings. Our desk version borrows the early GPT idea of a stack that reads only current and earlier positions. We use one layer and one head, with fixed position vectors in a table, and keep the original paper’s normalization after each addition and its ReLU. This license covers the calculation from embeddings through the output of that one block. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) · [Improving Language Understanding by Generative Pre-Training, §3.1](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
-
-### You Can Look at My Records Too
-
-From this chapter’s directory, run `sqlite3 :memory: < inspect.sql`. It loads the cards and parameters into SQLite and runs the whole block. This last query tells you exactly who seat 1 read.
-
-```sql
-SELECT a.key_pos, t.token, a.dot, a.score, a.numerator, a.weight
-FROM attention AS a JOIN input_token AS t ON t.pos = a.key_pos
-WHERE a.query_pos = 1
-ORDER BY a.key_pos;
-```
-
-SQLite needs its built-in `exp` and `sqrt` functions. To check both runs like the professor did, run `python3 verify.py`. Python checks the coordinates and values at each SQLite stage against a separate dense implementation and runs the card-swap check. Both runs check 17 stages from embeddings through the block output, including how many numbers belong at each step and exactly where they go. In the [recorded run](evidence.txt), all attention rows summed to one and the largest per-cell error was `1.11e-16`. When only the last card changed, the first two outputs matched exactly and the largest change in the last output was about `0.26005`. The sword took no part in the calculations. [Full SQL calculation](block.sql) · [Pass criteria](experiment.md)
